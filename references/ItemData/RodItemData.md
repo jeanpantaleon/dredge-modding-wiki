@@ -1,0 +1,5 @@
+### ROD
+
+`fishingSpeedModifier : float`
+
+---
